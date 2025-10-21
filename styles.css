@@ -1,0 +1,21 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+}
+.nav-menu{
+    display: flex;
+    justify-content: space-between;
+}
+.nav-link{
+    margin-left: 20px;
+}
+.grammy{
+    font-size: 40px;
+    
+}
+.Weeknd{
+    font-size: 50px;
+}
+.adj{
+    font-size: 30px;
+}
