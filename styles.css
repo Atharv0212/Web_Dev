@@ -79,4 +79,11 @@ body{
 .album{
     margin: 30px;
     background-color: beige;
+    padding: 20px;
+    padding-right: 10px;
+    border-radius: 30px;
+}
+.img{
+    border-radius: 30px;
+    margin-left: 25px;
 }
